@@ -1,6 +1,6 @@
 # Práctica HTML — Clase 27-08-2026
 
-Práctica introductoria de desarrollo web estático en HTML5 compuesta por dos páginas enlazadas entre sí (`index1.html` e `index2.html`), al igual que enlaces externos. 
+Práctica de introducción al desarrollo web estático en HTML5 compuesta por dos páginas enlazadas entre sí (`index1.html` e `index2.html`), al igual que enlaces externos. 
 ## Tecnologías
 - HTML5
 
